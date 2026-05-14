@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">GarrettPrep logo placeholder</title>
+  <desc id="desc">A simple hand-drawn GP mark used because no original logo asset was found.</desc>
+  <rect x="9" y="11" width="102" height="98" rx="18" fill="#fffef8" stroke="#111" stroke-width="7"/>
+  <path d="M24 38c16-18 48-17 67-2" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M34 57h31c-1 22-18 31-34 20-16-11-13-38 5-48" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M74 78V44h17c20 0 20 26 1 27H74" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 94c25 7 55 7 80-2" fill="none" stroke="#e9362f" stroke-width="6" stroke-linecap="round"/>
+  <text x="60" y="113" font-family="Comic Sans MS, Segoe Print, sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#111">placeholder</text>
+</svg>
